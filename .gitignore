@@ -1,0 +1,12 @@
+# Installed packages (Vercel re-installs these automatically)
+node_modules/
+
+# Build output
+dist/
+
+# Logs and local files
+*.log
+.DS_Store
+.vercel
+.env
+.env.local
